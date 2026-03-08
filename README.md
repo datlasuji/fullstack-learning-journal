@@ -1,1 +1,1 @@
-# fullstack-learning-journal
+# Mern Stack-learning-journal
